@@ -16,12 +16,12 @@ I like the part of software that connects everything: APIs, events, and data mov
 |---|---|
 | **Languages** | JavaScript / TypeScript / Java / Python / SQL / Apex / ABAP |
 | **Back-end** | NodeJS / REST & SOAP APIs / Webhooks / SAP BTP CAP |
-| **Integration** | SAP Cloud Integration (CPI) / Groovy / Mulesoft / IDoc / OData |
+| **Integration** | REST / HTTP / SAP Cloud Integration (CPI) / Groovy / Mulesoft / IDoc / OData |
 | **Messaging** | Apache Kafka / Redis |
-| **Data** | PostgreSQL / MongoDB / Snowflake / Databricks |
+| **Data** | PostgreSQL / pgvector / MongoDB / Snowflake / Databricks |
 | **Cloud & DevOps** | AWS / Azure / GCP / Docker / Kubernetes |
 | **Platforms** | SAP S/4HANA / SAP C4C / SAP CDC / Emarsys / Salesforce (LWC, Apex) |
-| **AI** | LLMs (Claude, GPT) / AI Agents / MCP / N8N |
+| **AI** | LLMs (Claude, GPT) / RAG / Embeddings & Vector Search / AI Agents & Multi-agent Orchestration / Tool Calling / MCP / Prompt Engineering / LLM Evals / N8N |
 | **Version control** | Git / GitHub |
 
 ### Selected work

@@ -16,12 +16,12 @@ Gosto da parte do software que conecta tudo: APIs, eventos e dados circulando en
 |---|---|
 | **Linguagens** | JavaScript / TypeScript / Java / Python / SQL / Apex / ABAP |
 | **Back-end** | NodeJS / APIs REST e SOAP / Webhooks / SAP BTP CAP |
-| **Integração** | SAP Cloud Integration (CPI) / Groovy / Mulesoft / IDoc / OData |
+| **Integração** | REST / HTTP / SAP Cloud Integration (CPI) / Groovy / Mulesoft / IDoc / OData |
 | **Mensageria** | Apache Kafka / Redis |
-| **Dados** | PostgreSQL / MongoDB / Snowflake / Databricks |
+| **Dados** | PostgreSQL / pgvector / MongoDB / Snowflake / Databricks |
 | **Cloud e DevOps** | AWS / Azure / GCP / Docker / Kubernetes |
 | **Plataformas** | SAP S/4HANA / SAP C4C / SAP CDC / Emarsys / Salesforce (LWC, Apex) |
-| **IA** | LLMs (Claude, GPT) / Agentes de IA / MCP / N8N |
+| **IA** | LLMs (Claude, GPT) / RAG / Embeddings e Busca Vetorial / Agentes de IA e Orquestração Multiagente / Tool Calling / MCP / Prompt Engineering / Avaliação de LLMs (Evals) / N8N |
 | **Versionamento** | Git / GitHub |
 
 ### Projetos em destaque
