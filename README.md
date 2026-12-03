@@ -29,26 +29,38 @@ I like the part of software that connects everything: APIs, events, and data mov
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Connect-Hub</b><br>
-      <sub>Multi-tenant API integration platform. New client integrations are onboarded through configuration instead of custom code each time.</sub><br><br>
-      <code>NodeJS</code> <code>Docker</code> <code>PostgreSQL</code> <code>REST</code>
+      <b><a href="https://github.com/lucas2k5/emarsys-hub">emarsys-hub</a></b><br>
+      <sub>Multi-tenant VTEX ↔ SAP Emarsys integration platform. Syncs products, orders, contacts, and wishlists for many clients and environments, all configured from a web panel. Credentials encrypted with AES-256-GCM, and queues with exponential backoff and an auditable dead-letter.</sub><br><br>
+      <code>NodeJS</code> <code>TypeScript</code> <code>Next.js</code> <code>PostgreSQL</code>
     </td>
     <td width="50%" valign="top">
-      <b>Data Automation SaaS</b><br>
-      <sub>Multi-tenant data automation platform with per-client tables, a logs panel, and dashboards, built on an event-driven pipeline.</sub><br><br>
-      <code>Kafka</code> <code>Docker</code> <code>Multi-tenant</code>
+      <b>Customer 360 → SAP BTP</b><br>
+      <sub>Migration of a customer 360 view from SAP Commerce (Hybris) to SAP BTP, embedded in SAP C4C. 20 ECC RFCs replaced by OData on S/4HANA through the SAP Cloud SDK; a follow-up version adds an AI assistant.</sub><br><br>
+      <code>SAP CAP</code> <code>TypeScript</code> <code>React</code> <code>UI5</code> <code>S/4HANA</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>MyGoalTop</b><br>
-      <sub>Personal finance app, built solo end to end, that helps people save money, cut credit card spending, and organize investments.</sub><br><br>
-      <code>NodeJS</code> <code>TypeScript</code> <code>JavaScript</code>
+      <b>FinHub</b><br>
+      <sub>Financial hub running in production for an auto parts retailer. Consolidates sales, marketplace fees, and invoices from Mercado Livre, Mercado Pago, and Tray with accounts payable into one dashboard, replacing spreadsheets.</sub><br><br>
+      <code>TypeScript</code> <code>Vue</code> <code>Supabase</code> <code>PostgreSQL</code>
     </td>
+    <td width="50%" valign="top">
+      <b>E-commerce ↔ ERP Sync</b><br>
+      <sub>Production middleware between Tray Commerce and the Linx ERP. Order webhooks are acknowledged immediately and processed asynchronously from a deduplicated queue, with a nightly stock sync.</sub><br><br>
+      <code>TypeScript</code> <code>Hono</code> <code>Webhooks</code> <code>Supabase</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <b>ECC → S/4HANA + Salesforce</b><br>
       <sub>Integration architecture for an ERP migration where the client also moved from SAP CRM to Salesforce, designed with a versioned contract so neither side needed rework after go-live.</sub><br><br>
       <code>SAP CPI</code> <code>S/4HANA</code> <code>Salesforce</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>MyGoalTop</b><br>
+      <sub>Personal finance app, built solo end to end, that helps people save money, cut credit card spending, and organize investments.</sub><br><br>
+      <code>NodeJS</code> <code>TypeScript</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
