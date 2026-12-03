@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Lucas Fernandes — Tech Lead e Arquiteto de Soluções" width="100%">
+  <img src="assets/banner.svg" alt="Lucas Fernandes — Tech Lead / Software Engineering Manager" width="100%">
 </p>
 
 <p align="right"><a href="README.md">English</a> · <b>Português</b></p>
 
-**Tech Lead e Arquiteto de Soluções** em São Paulo, com mais de 9 anos liderando times e desenhando **integrações de sistemas, serviços back-end e plataformas voltadas ao cliente**.
+**Tech Lead / Software Engineering Manager** em São Paulo, com mais de 9 anos liderando times e desenhando **integrações de sistemas, serviços back-end e plataformas voltadas ao cliente**.
 
 Gosto da parte do software que conecta tudo: APIs, eventos e dados circulando entre sistemas que nunca foram feitos para conversar entre si. A maior parte do meu trabalho fica entre o negócio e a engenharia, transformando um processo confuso numa arquitetura que o time consegue construir e manter.
 

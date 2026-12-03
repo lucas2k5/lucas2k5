@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Lucas Fernandes — Tech Lead and Solutions Architect" width="100%">
+  <img src="assets/banner.svg" alt="Lucas Fernandes — Tech Lead / Software Engineering Manager" width="100%">
 </p>
 
 <p align="right"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
-**Tech Lead and Solutions Architect** based in São Paulo, Brazil, with 9+ years leading teams and designing **system integrations, back-end services, and customer-facing platforms**.
+**Tech Lead / Software Engineering Manager** based in São Paulo, Brazil, with 9+ years leading teams and designing **system integrations, back-end services, and customer-facing platforms**.
 
 I like the part of software that connects everything: APIs, events, and data moving between systems that were never meant to talk to each other. Most of my work lives between business and engineering, turning a messy process into an architecture a team can build and run.
 
