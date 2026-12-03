@@ -70,7 +70,7 @@ I like the part of software that connects everything: APIs, events, and data mov
 - Led a team of 5 engineers: hiring, mentoring, and running performance and development cycles
 - Run strategic and technical meetings in English and Spanish with stakeholders in Mexico, Canada, and the US, defining scope, roadmap, and the trade-offs between business and technology
 - Lead Salesforce projects end to end, from sales and service flow design to complex integrations
-- Led a data engineering project for one of the largest banks in Latin America: database architecture with automated ingestion and transformation pipelines using AI and machine learning
+- Worked on a data engineering project for one of the largest banks in Latin America: database architecture with automated ingestion and transformation pipelines using AI and machine learning
 - Build intelligent automation with AI agents and LLMs on AWS, Azure, and GCP, including Generative AI projects with agents and MCP
 - English (C1) · Spanish (C2) · Portuguese (native)
 

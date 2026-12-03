@@ -70,7 +70,7 @@ Gosto da parte do software que conecta tudo: APIs, eventos e dados circulando en
 - Liderança de um time de 5 engenheiros, com contratação, mentoria e ciclos de avaliação e PDI
 - Condução de reuniões estratégicas e técnicas em inglês e espanhol com stakeholders no México, Canadá e EUA, definindo escopo, roadmap e os trade-offs entre negócio e tecnologia
 - Liderança de projetos Salesforce de ponta a ponta, do desenho dos fluxos de vendas e atendimento às integrações complexas
-- Liderança de um projeto de engenharia de dados para um dos maiores bancos da América Latina: arquitetura de banco de dados com pipelines automatizados de ingestão e transformação usando IA e machine learning
+- Atuação em um projeto de engenharia de dados para um dos maiores bancos da América Latina: arquitetura de banco de dados com pipelines automatizados de ingestão e transformação usando IA e machine learning
 - Automações inteligentes com agentes de IA e LLMs em AWS, Azure e GCP, incluindo projetos de IA Generativa com agentes e MCP
 - Inglês (C1) · Espanhol (C2) · Português (nativo)
 
