@@ -4,7 +4,7 @@
 
 <p align="right"><a href="README.md">English</a> · <b>Português</b></p>
 
-**Tech Lead e Arquiteto de Soluções** em São Paulo, com mais de 9 anos desenhando e construindo **integrações de sistemas, serviços back-end e plataformas voltadas ao cliente**.
+**Tech Lead e Arquiteto de Soluções** em São Paulo, com mais de 9 anos liderando times e desenhando **integrações de sistemas, serviços back-end e plataformas voltadas ao cliente**.
 
 Gosto da parte do software que conecta tudo: APIs, eventos e dados circulando entre sistemas que nunca foram feitos para conversar entre si. A maior parte do meu trabalho fica entre o negócio e a engenharia, transformando um processo confuso numa arquitetura que o time consegue construir e manter.
 
@@ -65,10 +65,13 @@ Gosto da parte do software que conecta tudo: APIs, eventos e dados circulando en
   </tr>
 </table>
 
-### Também
+### Liderança
 
 - Liderança de um time de 5 engenheiros, com contratação, mentoria e ciclos de avaliação e PDI
-- Atuação com stakeholders no México, Canadá, EUA e América Latina
+- Condução de reuniões estratégicas e técnicas em inglês e espanhol com stakeholders no México, Canadá e EUA, definindo escopo, roadmap e os trade-offs entre negócio e tecnologia
+- Liderança de projetos Salesforce de ponta a ponta, do desenho dos fluxos de vendas e atendimento às integrações complexas
+- Liderança de um projeto de engenharia de dados para um dos maiores bancos da América Latina: arquitetura de banco de dados com pipelines automatizados de ingestão e transformação usando IA e machine learning
+- Automações inteligentes com agentes de IA e LLMs em AWS, Azure e GCP, incluindo projetos de IA Generativa com agentes e MCP
 - Inglês (C1) · Espanhol (C2) · Português (nativo)
 
 ### Contato

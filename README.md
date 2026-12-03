@@ -4,7 +4,7 @@
 
 <p align="right"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
-**Tech Lead and Solutions Architect** based in São Paulo, Brazil, with 9+ years designing and building **system integrations, back-end services, and customer-facing platforms**.
+**Tech Lead and Solutions Architect** based in São Paulo, Brazil, with 9+ years leading teams and designing **system integrations, back-end services, and customer-facing platforms**.
 
 I like the part of software that connects everything: APIs, events, and data moving between systems that were never meant to talk to each other. Most of my work lives between business and engineering, turning a messy process into an architecture a team can build and run.
 
@@ -65,10 +65,13 @@ I like the part of software that connects everything: APIs, events, and data mov
   </tr>
 </table>
 
-### Also
+### Leadership
 
-- Led a team of 5 engineers; hired, mentored, and ran performance and development cycles
-- Worked with stakeholders in Mexico, Canada, the US, and across Latin America
+- Led a team of 5 engineers: hiring, mentoring, and running performance and development cycles
+- Run strategic and technical meetings in English and Spanish with stakeholders in Mexico, Canada, and the US, defining scope, roadmap, and the trade-offs between business and technology
+- Lead Salesforce projects end to end, from sales and service flow design to complex integrations
+- Led a data engineering project for one of the largest banks in Latin America: database architecture with automated ingestion and transformation pipelines using AI and machine learning
+- Build intelligent automation with AI agents and LLMs on AWS, Azure, and GCP, including Generative AI projects with agents and MCP
 - English (C1) · Spanish (C2) · Portuguese (native)
 
 ### Contact
